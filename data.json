@@ -1,1 +1,1 @@
-{"now":1797463414500,"fetched_at":"2026-12-16T23:23:35.161575+00:00","source":"ADSB.lol","ac":[]}
+{"now":1797477681,"fetched_at":"2026-12-17T03:21:26.828597+00:00","source":"OpenSky","ac":[{"hex":"7380c6","flight":"ELY001","lat":42.222,"lon":-2.2106,"alt_baro":34975,"alt_geom":35200,"gs":457.2,"track":276.78},{"hex":"3c5425","flight":"BCS196","lat":43.5899,"lon":-0.063,"alt_baro":33025,"alt_geom":33400,"gs":395.0,"track":235.1},{"hex":"3c542f","flight":"BCS8020","lat":42.2583,"lon":-0.2839,"alt_baro":32975,"alt_geom":33425,"gs":401.2,"track":223.08}]}
